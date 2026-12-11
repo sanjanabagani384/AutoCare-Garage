@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="AutoCare Garage">
+  <path fill="#E32636" d="M50 5 91 28.5v43L50 95 9 71.5v-43L50 5Z"/>
+  <path fill="#11161a" d="M50 14 83 33v34L50 86 17 67V33L50 14Z"/>
+  <path fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M23 58h54l-5-17a7 7 0 0 0-7-5H35a7 7 0 0 0-7 5l-5 17Zm8 0v9m38-9v9M29 48h42"/>
+  <circle cx="34" cy="62" r="5" fill="#E32636"/><circle cx="66" cy="62" r="5" fill="#E32636"/>
+</svg>
